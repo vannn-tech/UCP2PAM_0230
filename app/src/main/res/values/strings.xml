@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">UCP2PAM_0230</string>
+    <string name="app_title">TernakKU</string>
+    <string name="tagline">Katalog hewan ternak</string>
+
+    <!-- Umum -->
+    <string name="action_retry">Coba lagi</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_ok">OK</string>
+    <string name="action_logout">Keluar</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_search">Cari</string>
+    <string name="cd_add">Tambah hewan</string>
+    <string name="cd_edit">Ubah</string>
+    <string name="cd_delete">Hapus</string>
+    <string name="dialog_delete_title">Hapus data?</string>
+
+    <!-- Validasi -->
+    <string name="err_required">Wajib diisi</string>
+    <string name="err_email_invalid">Format email tidak valid</string>
+    <string name="err_username_short">Username minimal 3 karakter</string>
+    <string name="err_username_space">Username tidak boleh mengandung spasi</string>
+    <string name="err_password_short">Password minimal 8 karakter</string>
+    <string name="err_harga_invalid">Harga harus berupa angka lebih dari 0</string>
+
+    <!-- Login dan Register -->
+    <string name="label_email">Email</string>
+    <string name="label_username">Username</string>
+    <string name="label_password">Password</string>
+    <string name="action_login">Masuk</string>
+    <string name="action_register">Daftar</string>
+    <string name="link_to_register">Belum punya akun? Daftar</string>
+    <string name="link_to_login">Sudah punya akun? Masuk</string>
+    <string name="title_register">Daftar Akun</string>
+    <string name="register_success">Registrasi berhasil, silakan masuk</string>
+
+    <!-- Katalog -->
+    <string name="title_katalog">Katalog Hewan</string>
+    <string name="search_hewan">Cari nama atau jenis hewan</string>
+    <string name="empty_katalog">Belum ada data hewan</string>
+    <string name="empty_search">Tidak ada hewan yang cocok</string>
+    <string name="label_harga_row">Harga: %1$s</string>
+
+    <!-- Detail dan Form -->
+    <string name="title_detail">Detail Hewan</string>
+    <string name="title_tambah">Tambah Hewan</string>
+    <string name="title_ubah">Ubah Hewan</string>
+    <string name="label_nama">Nama</string>
+    <string name="label_jenis">Jenis</string>
+    <string name="label_tanggal_lahir">Tanggal lahir (opsional)</string>
+    <string name="label_harga">Harga (Rupiah)</string>
+    <string name="label_status">Status</string>
+    <string name="status_tersedia">Tersedia</string>
+    <string name="status_terjual">Terjual</string>
+    <string name="not_set">Belum diisi</string>
+    <string name="delete_confirm">Hewan \"%1$s\" akan dihapus permanen.</string>
+</resources>
